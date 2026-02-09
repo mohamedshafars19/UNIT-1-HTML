@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Forms - Validation and Fieldset</title>
+</head>
+<body>
+
+    <h1>HTML5 Form Validation & Field Grouping</h1>
+
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label>
+                Full Name:
+                <input type="text" required minlength="3" placeholder="Enter your name">
+            </label>
+            <br><br>
+
+            <label>
+                Email:
+                <input type="email" required placeholder="Enter your email">
+            </label>
+            <br><br>
+
+            <label>
+                Age:
+                <input type="number" required min="18" max="60">
+            </label>
+            <br><br>
+
+            <label>
+                Password:
+                <input type="password" required minlength="6">
+            </label>
+
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Register">
+
+    </form>
+
+</body>
+</html>
